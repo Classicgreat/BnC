@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=BnC
+Exec=/mnt/Proj/Cpp/BnC/BnC.out
+MimeType=application/shrine;application/json;
+Categories=Utility;
+Terminal=true
+Icon=/mnt/Proj/Cpp/BnC/Bulls_and_Cows.ico
